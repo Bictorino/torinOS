@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="torinOS.Domain/torinOS.Domain.csproj" />
+  <Project Path="torinOS.Infra/torinOS.Infra.csproj" />
+  <Project Path="torinOS.Repositories/torinOS.Repositories.csproj" />
+  <Project Path="torinOS.Services/torinOS.Services.csproj" />
+  <Project Path="torinOS.UI/torinOS.UI.csproj" />
+</Solution>
